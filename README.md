@@ -1,6 +1,6 @@
 # ISM2411 Capstone — Finance Analysis
 
-[Capstone Video](https://www.youtube.com/watch?v=VIDEO_ID)
+[Capstone Video]([text](https://www.youtube.com/watch?v=THgmnejtFFs))
 
 ## How to Run It
 
